@@ -1,5 +1,5 @@
 // SongStar V22/V23 - Fixed Service Worker - works with any HTML filename
-const CACHE_NAME = 'songstar-v31-tulip-1'; // bump this on each release
+const CACHE_NAME = 'songstar-v35-tulip-1'; // bump this on each release
 // Don't hardcode index.html - cache root and current page, whatever it's called
 const APP_SHELL = [
   './'
